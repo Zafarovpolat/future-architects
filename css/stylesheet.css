@@ -1,0 +1,193 @@
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-Bold.eot");
+  src: local("AvenirNext Cyr Bold"), local("AvenirNextCyr-Bold"),
+    url("../AvenirNext/AvenirNextCyr-Bold.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-Bold.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-Bold.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-Bold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-ThinItalic.eot");
+  src: local("AvenirNext Cyr Thin Italic"), local("AvenirNextCyr-ThinItalic"),
+    url("../AvenirNext/AvenirNextCyr-ThinItalic.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-ThinItalic.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-ThinItalic.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-MediumItalic.eot");
+  src: local("AvenirNext Cyr Medium Italic"),
+    local("AvenirNextCyr-MediumItalic"),
+    url("../AvenirNext/AvenirNextCyr-MediumItalic.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-MediumItalic.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-MediumItalic.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr Ultra";
+  src: url("../AvenirNext/AvenirNextCyr-UltraLightIt.eot");
+  src: local("AvenirNext Cyr Ultra Light Italic"),
+    local("AvenirNextCyr-UltraLightIt"),
+    url("../AvenirNext/AvenirNextCyr-UltraLightIt.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-UltraLightIt.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-UltraLightIt.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-UltraLightIt.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-Light.eot");
+  src: local("AvenirNext Cyr Light"), local("AvenirNextCyr-Light"),
+    url("../AvenirNext/AvenirNextCyr-Light.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-Light.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-Light.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-Italic.eot");
+  src: local("AvenirNext Cyr Italic"), local("AvenirNextCyr-Italic"),
+    url("../AvenirNext/AvenirNextCyr-Italic.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-Italic.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-Italic.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-Italic.ttf") format("truetype");
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-BoldItalic.eot");
+  src: local("AvenirNext Cyr Bold Italic"), local("AvenirNextCyr-BoldItalic"),
+    url("../AvenirNext/AvenirNextCyr-BoldItalic.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-BoldItalic.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-BoldItalic.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-BoldItalic.ttf") format("truetype");
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-Heavy.eot");
+  src: local("AvenirNext Cyr Heavy"), local("AvenirNextCyr-Heavy"),
+    url("../AvenirNext/AvenirNextCyr-Heavy.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-Heavy.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-Heavy.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-Heavy.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-HeavyItalic.eot");
+  src: local("AvenirNext Cyr Heavy Italic"), local("AvenirNextCyr-HeavyItalic"),
+    url("../AvenirNext/AvenirNextCyr-HeavyItalic.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-HeavyItalic.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-HeavyItalic.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-HeavyItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-Thin.eot");
+  src: local("AvenirNext Cyr Thin"), local("AvenirNextCyr-Thin"),
+    url("../AvenirNext/AvenirNextCyr-Thin.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-Thin.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-Thin.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-Medium.eot");
+  src: local("AvenirNext Cyr Medium"), local("AvenirNextCyr-Medium"),
+    url("../AvenirNext/AvenirNextCyr-Medium.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-Medium.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-Medium.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-DemiItalic.eot");
+  src: local("AvenirNext Cyr Demi Italic"), local("AvenirNextCyr-DemiItalic"),
+    url("../AvenirNext/AvenirNextCyr-DemiItalic.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-DemiItalic.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-DemiItalic.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-DemiItalic.ttf") format("truetype");
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-Demi.eot");
+  src: local("AvenirNext Cyr Demi"), local("AvenirNextCyr-Demi"),
+    url("../AvenirNext/AvenirNextCyr-Demi.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-Demi.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-Demi.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-Demi.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-Regular.eot");
+  src: local("AvenirNext Cyr Regular"), local("AvenirNextCyr-Regular"),
+    url("../AvenirNext/AvenirNextCyr-Regular.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-Regular.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-Regular.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr";
+  src: url("../AvenirNext/AvenirNextCyr-LightItalic.eot");
+  src: local("AvenirNext Cyr Light Italic"), local("AvenirNextCyr-LightItalic"),
+    url("../AvenirNext/AvenirNextCyr-LightItalic.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-LightItalic.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-LightItalic.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "AvenirNext Cyr Ultra";
+  src: url("../AvenirNext/AvenirNextCyr-UltraLight.eot");
+  src: local("AvenirNext Cyr Ultra Light"), local("AvenirNextCyr-UltraLight"),
+    url("../AvenirNext/AvenirNextCyr-UltraLight.eot?#iefix") format("embedded-opentype"),
+    url("../AvenirNext/AvenirNextCyr-UltraLight.woff2") format("woff2"),
+    url("../AvenirNext/AvenirNextCyr-UltraLight.woff") format("woff"),
+    url("../AvenirNext/AvenirNextCyr-UltraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+}
